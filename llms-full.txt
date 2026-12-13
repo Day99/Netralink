@@ -1,0 +1,1396 @@
+# NetraLink — teks lengkap halaman (untuk asisten AI)
+> Sumber: https://netralink.timurintisinergi.co.id/ · Kontak: WhatsApp +62 857-3590-0003 · Diperbarui 2026-12-13
+
+# NetraLink by TIS — Jaringan Gedung, Monitoring & Perangkat IT
+URL: https://netralink.timurintisinergi.co.id/
+Diperbarui: 2026-12-13
+
+NetraLink by PT Timur Inti Sinergi: desain & instalasi jaringan gedung, WiFi enterprise, CCTV, monitoring, UPS, serta pengadaan perangkat IT & aksesoris jaringan (SFP, patchcord, kabel fiber optik, rack, OTB) untuk kantor, kampus, hotel, dan area komersial.
+
+LayananSolusiProduk & Aksesoris JaringanDokumentasi LapanganProses KerjaFAQKontak Chat WhatsApp
+
+BY TISSub-brand PT Timur Inti Sinergi
+
+## Jaringan gedung yang andal, terpantau setiap saat.
+
+NetraLink mendesain, membangun, dan merawat infrastruktur jaringan untuk kantor, kampus, hotel, dan area komersial. Kami juga menyediakan perangkat IT dan aksesoris jaringan, mulai dari SFP, patchcord, dan kabel fiber optik hingga server rack. Pengadaan dan instalasi cukup lewat satu mitra.
+
+Jadwalkan Survey Lihat Produk IT
+
+Survey & desain Pengadaan perangkat Instalasi & ATP Maintenance
+
+netra://gedung-a/monitorLIVE
+
+Uptime99.9%
+
+Device48online
+
+Alert0aktif
+
+Contoh tampilan dashboard monitoring
+
+300+KM jaringan fiber optik terbangun
+
+400+KM jaringan dalam maintenance
+
+500+Work order instalasi perangkat pelanggan
+
+3Kantor operasional: Makassar, Palu, Jakarta
+
+Rekam jejak lapangan grup PT Timur Inti Sinergi
+
+Layanan
+
+### Semua lapisan jaringan gedung, ditangani satu tim.
+
+Kami menangani infrastruktur fisik, WiFi, sistem keamanan, hingga daya cadangan, lalu memastikan semuanya terpantau dari satu dashboard.
+
+Ilustrasi
+
+#### Network Infrastructure
+
+Fondasi kabel dan fiber yang rapi, terdokumentasi, dan siap dikembangkan.
+- Building network design & BOQ
+- LAN & fiber optik indoor
+- Structured cabling Cat6/Cat6A
+- Rack, patch panel & labeling
+
+Ilustrasi
+
+#### Enterprise WiFi
+
+Sinyal merata di setiap lantai dengan manajemen terpusat.
+- Survey & heatmap coverage
+- Access point indoor/outdoor
+- Hotspot & captive portal
+- Segmentasi SSID/VLAN tamu
+
+Ilustrasi
+
+#### CCTV & Monitoring
+
+Keamanan visual dan pemantauan jaringan dari mana saja.
+- Sistem CCTV IP & NVR
+- TV monitoring / video wall
+- Dashboard monitoring jaringan
+- Notifikasi gangguan
+
+#### Power & Maintenance
+
+Operasional tetap berjalan saat listrik bermasalah.
+- UPS & power backup
+- Grounding & kelistrikan perangkat
+- Maintenance berkala
+- Penanganan gangguan on-site
+
+Solusi per Sektor
+
+### Disesuaikan dengan cara gedung Anda digunakan.
+
+#### Office Network Solution
+
+LAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+#### Campus Network Solution
+
+Backbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+#### Hotel Network Solution
+
+WiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+#### Commercial & Retail
+
+Konektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+Perangkat IT & Aksesoris Jaringan
+
+### Pengadaan perangkat IT, satuan maupun partai.
+
+Perangkat aktif jaringan, komputer, CCTV, dan UPS, plus aksesoris fiber optik dan jaringan untuk kebutuhan proyek, kantor, dan instansi, lengkap dengan penawaran resmi.
+
+Perangkat Jaringan Komputer & Laptop CCTV & Keamanan Power & UPS Aksesoris Fiber Optik Aksesoris Jaringan & Rack
+
+#### Perangkat Jaringan
+
+Perangkat aktif untuk LAN, WiFi, dan konektivitas internet, dari skala kantor kecil hingga gedung bertingkat.
+
+Minta PenawaranDetail
+
+Access point ceiling mount
+
+Ilustrasi
+Rack perangkat jaringan
+
+Router & load balancerKantor, cabang, hotspot
+
+Switch managed & unmanagedPoE, L2/L3, 8–48 port
+
+Access point WiFiIndoor, outdoor, ceiling mount
+
+Wireless bridge / PtPLink antar gedung
+
+Firewall & security gatewayProteksi jaringan kantor
+
+OLT & ONTJaringan fiber internal gedung
+
+#### Komputer & Laptop
+
+Perangkat kerja untuk staf, admin, operator, dan ruang server.
+
+Minta PenawaranDetail
+
+Laptop bisnisSpesifikasi sesuai kebutuhan kerja
+
+PC desktop & All-in-OneKantor, kasir, operator
+
+MonitorOffice, profesional, multi-display
+
+Server & NASFile server, backup, CCTV storage
+
+Printer, scanner & multifungsiInkjet, laser, dot matrix
+
+Upgrade komponenSSD, RAM, HDD, VGA
+
+#### CCTV & Keamanan
+
+Perangkat pemantauan visual dan kontrol akses untuk gedung dan area usaha.
+
+Minta PenawaranDetail
+
+Ilustrasi
+
+Ilustrasi
+
+Kamera IP & analogDome, bullet, PTZ
+
+NVR / DVR4–64 channel
+
+HDD surveillanceUntuk rekaman 24/7
+
+Access control & fingerprintAbsensi & akses pintu
+
+Video door phone & intercomRumah, kantor, apartemen
+
+TV monitor & bracketRuang kontrol / video wall
+
+#### Power & UPS
+
+Proteksi daya agar perangkat penting tidak mati mendadak.
+
+Minta PenawaranDetail
+
+UPS line-interactivePC, router, perangkat kecil
+
+UPS onlineServer, rack, ruang kontrol
+
+Baterai UPS penggantiBerbagai kapasitas
+
+Stabilizer & AVRArea tegangan tidak stabil
+
+PDU rackDistribusi daya di rack
+
+Surge protectorProteksi lonjakan listrik
+
+#### Aksesoris Fiber Optik
+
+Material pasif fiber untuk backbone gedung, antar lantai, hingga ke perangkat aktif.
+
+Minta PenawaranDetail
+
+SFP module
+
+Patchcord FO SC–FC duplex
+
+Patchcord drop core SC
+
+Ilustrasi
+ODF / terminal box
+
+SFP / SFP+ module1G, 10G, BiDi, SM/MM
+
+Patchcord fiber optikSC, LC, FC · simplex/duplex
+
+Kabel fiber optikIndoor, outdoor, drop core, ADSS
+
+OTB / ODF / terminal boxWall mount & rack mount
+
+Pigtail & adapterSC/LC/FC, UPC/APC
+
+Splitter PLC1:2 – 1:32, box & modul
+
+Joint closure & sleeveProteksi sambungan splicing
+
+Media converterFiber ke LAN, SM/MM
+
+#### Aksesoris Jaringan & Rack
+
+Material copper, rack, dan manajemen kabel untuk instalasi yang rapi dan mudah dirawat.
+
+Minta PenawaranDetail
+
+Server rack standing
+
+Rack wall mount
+
+Ilustrasi
+Cable management rack
+
+Ilustrasi
+Cable tray
+
+Server rack & wall mount6U–42U, open rack & close rack
+
+Patchcord UTPCat5e, Cat6, Cat6A · berbagai panjang
+
+Kabel UTP / FTPCat5e, Cat6, Cat6A per roll
+
+Patch panel & keystone24/48 port, modular
+
+Cable duct & cable trayDuct PVC, tray, ladder rack
+
+Konektor & boot RJ45Cat5e/Cat6, shielded
+
+Cable managementOrganizer, cable ties, velcro, label
+
+Tools jaringanCrimping, LAN tester, OPM, VFL
+
+Penawaran resmiQuotation dan dokumen pengadaan untuk kantor & instansi.
+
+Produk baru & bergaransiGaransi sesuai ketentuan masing-masing merek.
+
+Bisa sekalian dipasangInstalasi & konfigurasi oleh tim teknis kami.
+
+Request for Quotation
+
+#### Kirim daftar kebutuhan, kami siapkan penawarannya.
+
+Isi form singkat ini. Pesan akan terbuka di WhatsApp dan langsung terkirim ke tim NetraLink.
+
+Dokumentasi Lapangan
+
+### Dikerjakan tim lapangan yang berpengalaman.
+
+Foto pekerjaan nyata tim teknis grup PT Timur Inti Sinergi: fiber optik, perangkat jaringan, hingga maintenance kabinet.
+
+Penyambungan fiber optik dengan fusion splicer
+
+Konfigurasi perangkat jaringan di dalam gedung
+
+Terminasi kabel fiber optik
+
+Inspeksi dan maintenance kabinet ODC
+
+Pekerjaan malam: pengecekan dan terminasi kabel
+
+Penarikan kabel fiber optik
+
+Dokumentasi proyek tim grup PT Timur Inti Sinergi. Gambar berlabel "Ilustrasi" di halaman ini adalah visual pendukung, bukan foto proyek.
+
+Kenapa NetraLink
+
+### Satu mitra, dari barang sampai jaringan berjalan.
+
+01
+
+#### One-stop solution
+
+Pengadaan, instalasi, konfigurasi, dan maintenance ditangani satu tim. Tidak perlu koordinasi banyak vendor.
+
+02
+
+#### Tim lapangan berpengalaman
+
+Didukung tim teknis grup PT Timur Inti Sinergi yang terbiasa dengan proyek fiber optik dan infrastruktur telekomunikasi.
+
+03
+
+#### Terdokumentasi rapi
+
+Setiap pekerjaan dilengkapi as-built drawing, labeling, hasil testing, dan berita acara serah terima.
+
+04
+
+#### Terpantau setelah serah terima
+
+Maintenance berkala dan dashboard monitoring membantu gangguan terdeteksi sebelum mengganggu operasional.
+
+Proses Kerja
+
+### Enam langkah yang jelas dan terukur.
+
+#### Survey
+
+Cek lokasi, kebutuhan, dan kondisi eksisting.
+
+#### Desain & BOQ
+
+Topologi, daftar material, dan penawaran.
+
+#### Pengadaan
+
+Perangkat & material disiapkan sesuai BOQ.
+
+#### Instalasi
+
+Pemasangan dan konfigurasi oleh tim teknis.
+
+#### Testing & ATP
+
+Uji fungsi, dokumentasi, serah terima.
+
+#### Maintenance
+
+Monitoring & perawatan berkala.
+
+Pengalaman Grup
+
+### Dipercaya mitra telekomunikasi nasional.
+
+Sebagai bagian dari PT Timur Inti Sinergi, NetraLink membawa pengalaman kerja bersama operator dan kontraktor telekomunikasi berikut.
+
+ICON+Telkom AksesFiberhomeAlitaXL HomeEbetel
+
+#### Trust
+
+Transparan dalam penawaran, jujur dalam progres, dan bertanggung jawab atas hasil kerja.
+
+#### Innovative
+
+Memilih teknologi yang tepat guna, bukan sekadar yang paling mahal.
+
+#### Satisfaction
+
+Pekerjaan selesai ketika jaringan berjalan baik dan pelanggan puas.
+
+### Unduh company profile NetraLink.
+
+Ringkasan layanan, solusi per sektor, katalog perangkat IT & aksesoris jaringan, dan proses kerja kami dalam satu dokumen PDF.
+
+Download PDF Minta Presentasi
+
+FAQ
+
+### Pertanyaan yang sering diajukan
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+Kontak
+
+### Mari diskusikan kebutuhan Anda.
+
+WhatsApp0857 3590 0003
+
+Emailsales@timurintisinergi.co.id
+
+Kantor Pusat
+
+#### Makassar
+
+Sulawesi Selatan
+Buka di Google Maps
+
+Kantor Cabang
+
+#### Palu
+
+Sulawesi Tengah
+Buka di Google Maps
+
+Kantor Cabang
+
+#### Jakarta
+
+DKI Jakarta
+Buka di Google Maps
+
+### Minta penawaran
+
+Ceritakan kebutuhan jaringan, WiFi, CCTV atau perangkat IT Anda — tim NetraLink akan menghubungi Anda.
+
+---
+
+# CCTV & Monitoring — Jaringan Gedung | NetraLink
+URL: https://netralink.timurintisinergi.co.id/layanan/cctv-dan-monitoring/
+Diperbarui: 2026-12-13
+
+Keamanan visual dan pemantauan jaringan dari mana saja. Sistem CCTV IP & NVR, TV monitoring / video wall, Dashboard monitoring jaringan, Notifikasi…
+
+Layanan NetraLink
+
+## CCTV & Monitoring
+
+Keamanan visual dan pemantauan jaringan dari mana saja.
+
+Minta penawaranChat WhatsApp
+
+Ilustrasi
+
+### Ringkasan singkat: CCTV & Monitoring
+- Apa: Keamanan visual dan pemantauan jaringan dari mana saja. Sistem CCTV IP & NVR, TV monitoring / video wall, Dashboard monitoring jaringan, Notifikasi…
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Cakupan pekerjaan
+
+Sistem CCTV IP & NVR
+
+TV monitoring / video wall
+
+Dashboard monitoring jaringan
+
+Notifikasi gangguan
+
+Gambar berlabel "Ilustrasi" adalah visual pendukung, bukan foto proyek.
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran CCTV & Monitoring
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Network InfrastructureEnterprise WiFiPower & MaintenancePerangkat JaringanKomputer & LaptopCCTV & KeamananPower & UPSAksesoris Fiber OptikAksesoris Jaringan & Rack
+
+---
+
+# Enterprise WiFi — Jaringan Gedung | NetraLink
+URL: https://netralink.timurintisinergi.co.id/layanan/enterprise-wifi/
+Diperbarui: 2026-12-13
+
+Sinyal merata di setiap lantai dengan manajemen terpusat. Survey & heatmap coverage, Access point indoor/outdoor, Hotspot & captive portal, Segmentasi…
+
+Layanan NetraLink
+
+## Enterprise WiFi
+
+Sinyal merata di setiap lantai dengan manajemen terpusat.
+
+Minta penawaranChat WhatsApp
+
+Ilustrasi
+
+### Ringkasan singkat: Enterprise WiFi
+- Apa: Sinyal merata di setiap lantai dengan manajemen terpusat. Survey & heatmap coverage, Access point indoor/outdoor, Hotspot & captive portal, Segmentasi…
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Cakupan pekerjaan
+
+Survey & heatmap coverage
+
+Access point indoor/outdoor
+
+Hotspot & captive portal
+
+Segmentasi SSID/VLAN tamu
+
+Gambar berlabel "Ilustrasi" adalah visual pendukung, bukan foto proyek.
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran Enterprise WiFi
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Network InfrastructureCCTV & MonitoringPower & MaintenancePerangkat JaringanKomputer & LaptopCCTV & KeamananPower & UPSAksesoris Fiber OptikAksesoris Jaringan & Rack
+
+---
+
+# Network Infrastructure — Jaringan Gedung | NetraLink
+URL: https://netralink.timurintisinergi.co.id/layanan/network-infrastructure/
+Diperbarui: 2026-12-13
+
+Fondasi kabel dan fiber yang rapi, terdokumentasi, dan siap dikembangkan. Building network design & BOQ, LAN & fiber optik indoor, Structured cabling…
+
+Layanan NetraLink
+
+## Network Infrastructure
+
+Fondasi kabel dan fiber yang rapi, terdokumentasi, dan siap dikembangkan.
+
+Minta penawaranChat WhatsApp
+
+Ilustrasi
+
+### Ringkasan singkat: Network Infrastructure
+- Apa: Fondasi kabel dan fiber yang rapi, terdokumentasi, dan siap dikembangkan. Building network design & BOQ, LAN & fiber optik indoor, Structured cabling…
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Cakupan pekerjaan
+
+Building network design & BOQ
+
+LAN & fiber optik indoor
+
+Structured cabling Cat6/Cat6A
+
+Rack, patch panel & labeling
+
+Gambar berlabel "Ilustrasi" adalah visual pendukung, bukan foto proyek.
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran Network Infrastructure
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Enterprise WiFiCCTV & MonitoringPower & MaintenancePerangkat JaringanKomputer & LaptopCCTV & KeamananPower & UPSAksesoris Fiber OptikAksesoris Jaringan & Rack
+
+---
+
+# Power & Maintenance — Jaringan Gedung | NetraLink
+URL: https://netralink.timurintisinergi.co.id/layanan/power-dan-maintenance/
+Diperbarui: 2026-12-13
+
+Operasional tetap berjalan saat listrik bermasalah. UPS & power backup, Grounding & kelistrikan perangkat, Maintenance berkala, Penanganan gangguan on-site.…
+
+Layanan NetraLink
+
+## Power & Maintenance
+
+Operasional tetap berjalan saat listrik bermasalah.
+
+Minta penawaranChat WhatsApp
+
+### Ringkasan singkat: Power & Maintenance
+- Apa: Operasional tetap berjalan saat listrik bermasalah. UPS & power backup, Grounding & kelistrikan perangkat, Maintenance berkala, Penanganan gangguan on-site.…
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Cakupan pekerjaan
+
+UPS & power backup
+
+Grounding & kelistrikan perangkat
+
+Maintenance berkala
+
+Penanganan gangguan on-site
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran Power & Maintenance
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Network InfrastructureEnterprise WiFiCCTV & MonitoringPerangkat JaringanKomputer & LaptopCCTV & KeamananPower & UPSAksesoris Fiber OptikAksesoris Jaringan & Rack
+
+---
+
+# Aksesoris Fiber Optik — Pengadaan | NetraLink
+URL: https://netralink.timurintisinergi.co.id/produk/aksesoris-fiber-optik/
+Diperbarui: 2026-12-13
+
+Material pasif fiber untuk backbone gedung, antar lantai, hingga ke perangkat aktif. SFP / SFP+ module, Patchcord fiber optik, Kabel fiber optik, OTB / ODF…
+
+Perangkat IT NetraLink
+
+## Aksesoris Fiber Optik
+
+Material pasif fiber untuk backbone gedung, antar lantai, hingga ke perangkat aktif.
+
+Minta penawaranChat WhatsApp
+
+### Ringkasan singkat: Aksesoris Fiber Optik
+- Apa: Material pasif fiber untuk backbone gedung, antar lantai, hingga ke perangkat aktif. SFP / SFP+ module, Patchcord fiber optik, Kabel fiber optik, OTB / ODF…
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Yang bisa kami sediakan
+
+SFP / SFP+ module1G, 10G, BiDi, SM/MM
+
+Patchcord fiber optikSC, LC, FC · simplex/duplex
+
+Kabel fiber optikIndoor, outdoor, drop core, ADSS
+
+OTB / ODF / terminal boxWall mount & rack mount
+
+Pigtail & adapterSC/LC/FC, UPC/APC
+
+Splitter PLC1:2 – 1:32, box & modul
+
+Joint closure & sleeveProteksi sambungan splicing
+
+Media converterFiber ke LAN, SM/MM
+
+Satuan maupun partai, lengkap dengan penawaran resmi untuk kebutuhan proyek, kantor, dan instansi.
+
+### Galeri
+
+Patchcord FO SC–FC duplex
+
+Patchcord drop core SC
+
+Ilustrasi
+ODF / terminal box
+
+Gambar berlabel "Ilustrasi" adalah visual pendukung, bukan foto proyek.
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran Aksesoris Fiber Optik
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Network InfrastructureEnterprise WiFiCCTV & MonitoringPower & MaintenancePerangkat JaringanKomputer & LaptopCCTV & KeamananPower & UPSAksesoris Jaringan & Rack
+
+---
+
+# Aksesoris Jaringan & Rack — Pengadaan | NetraLink
+URL: https://netralink.timurintisinergi.co.id/produk/aksesoris-jaringan-dan-rack/
+Diperbarui: 2026-12-13
+
+Material copper, rack, dan manajemen kabel untuk instalasi yang rapi dan mudah dirawat. Server rack & wall mount, Patchcord UTP, Kabel UTP / FTP, Patch…
+
+Perangkat IT NetraLink
+
+## Aksesoris Jaringan & Rack
+
+Material copper, rack, dan manajemen kabel untuk instalasi yang rapi dan mudah dirawat.
+
+Minta penawaranChat WhatsApp
+
+### Ringkasan singkat: Aksesoris Jaringan & Rack
+- Apa: Material copper, rack, dan manajemen kabel untuk instalasi yang rapi dan mudah dirawat. Server rack & wall mount, Patchcord UTP, Kabel UTP / FTP, Patch…
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Yang bisa kami sediakan
+
+Server rack & wall mount6U–42U, open rack & close rack
+
+Patchcord UTPCat5e, Cat6, Cat6A · berbagai panjang
+
+Kabel UTP / FTPCat5e, Cat6, Cat6A per roll
+
+Patch panel & keystone24/48 port, modular
+
+Cable duct & cable trayDuct PVC, tray, ladder rack
+
+Konektor & boot RJ45Cat5e/Cat6, shielded
+
+Cable managementOrganizer, cable ties, velcro, label
+
+Tools jaringanCrimping, LAN tester, OPM, VFL
+
+Satuan maupun partai, lengkap dengan penawaran resmi untuk kebutuhan proyek, kantor, dan instansi.
+
+### Galeri
+
+Rack wall mount
+
+Ilustrasi
+Cable management rack
+
+Ilustrasi
+Cable tray
+
+Gambar berlabel "Ilustrasi" adalah visual pendukung, bukan foto proyek.
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran Aksesoris Jaringan & Rack
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Network InfrastructureEnterprise WiFiCCTV & MonitoringPower & MaintenancePerangkat JaringanKomputer & LaptopCCTV & KeamananPower & UPSAksesoris Fiber Optik
+
+---
+
+# CCTV & Keamanan — Pengadaan | NetraLink
+URL: https://netralink.timurintisinergi.co.id/produk/cctv-dan-keamanan/
+Diperbarui: 2026-12-13
+
+Perangkat pemantauan visual dan kontrol akses untuk gedung dan area usaha. Kamera IP & analog, NVR / DVR, HDD surveillance, Access control & fingerprint.…
+
+Perangkat IT NetraLink
+
+## CCTV & Keamanan
+
+Perangkat pemantauan visual dan kontrol akses untuk gedung dan area usaha.
+
+Minta penawaranChat WhatsApp
+
+Ilustrasi
+
+### Ringkasan singkat: CCTV & Keamanan
+- Apa: Perangkat pemantauan visual dan kontrol akses untuk gedung dan area usaha. Kamera IP & analog, NVR / DVR, HDD surveillance, Access control & fingerprint.…
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Yang bisa kami sediakan
+
+Kamera IP & analogDome, bullet, PTZ
+
+NVR / DVR4–64 channel
+
+HDD surveillanceUntuk rekaman 24/7
+
+Access control & fingerprintAbsensi & akses pintu
+
+Video door phone & intercomRumah, kantor, apartemen
+
+TV monitor & bracketRuang kontrol / video wall
+
+Satuan maupun partai, lengkap dengan penawaran resmi untuk kebutuhan proyek, kantor, dan instansi.
+
+### Galeri
+
+Ilustrasi
+Ilustrasi video wall CCTV
+
+Gambar berlabel "Ilustrasi" adalah visual pendukung, bukan foto proyek.
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran CCTV & Keamanan
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Network InfrastructureEnterprise WiFiCCTV & MonitoringPower & MaintenancePerangkat JaringanKomputer & LaptopPower & UPSAksesoris Fiber OptikAksesoris Jaringan & Rack
+
+---
+
+# Komputer & Laptop — Pengadaan | NetraLink
+URL: https://netralink.timurintisinergi.co.id/produk/komputer-dan-laptop/
+Diperbarui: 2026-12-13
+
+Perangkat kerja untuk staf, admin, operator, dan ruang server. Laptop bisnis, PC desktop & All-in-One, Monitor, Server & NAS. Minta penawaran NetraLink.
+
+Perangkat IT NetraLink
+
+## Komputer & Laptop
+
+Perangkat kerja untuk staf, admin, operator, dan ruang server.
+
+Minta penawaranChat WhatsApp
+
+Komputer & Laptop
+
+### Ringkasan singkat: Komputer & Laptop
+- Apa: Perangkat kerja untuk staf, admin, operator, dan ruang server. Laptop bisnis, PC desktop & All-in-One, Monitor, Server & NAS. Minta penawaran NetraLink.
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Yang bisa kami sediakan
+
+Laptop bisnisSpesifikasi sesuai kebutuhan kerja
+
+PC desktop & All-in-OneKantor, kasir, operator
+
+MonitorOffice, profesional, multi-display
+
+Server & NASFile server, backup, CCTV storage
+
+Printer, scanner & multifungsiInkjet, laser, dot matrix
+
+Upgrade komponenSSD, RAM, HDD, VGA
+
+Satuan maupun partai, lengkap dengan penawaran resmi untuk kebutuhan proyek, kantor, dan instansi.
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran Komputer & Laptop
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Network InfrastructureEnterprise WiFiCCTV & MonitoringPower & MaintenancePerangkat JaringanCCTV & KeamananPower & UPSAksesoris Fiber OptikAksesoris Jaringan & Rack
+
+---
+
+# Perangkat Jaringan — Pengadaan | NetraLink
+URL: https://netralink.timurintisinergi.co.id/produk/perangkat-jaringan/
+Diperbarui: 2026-12-13
+
+Perangkat aktif untuk LAN, WiFi, dan konektivitas internet, dari skala kantor kecil hingga gedung bertingkat. Router & load balancer, Switch managed &…
+
+Perangkat IT NetraLink
+
+## Perangkat Jaringan
+
+Perangkat aktif untuk LAN, WiFi, dan konektivitas internet, dari skala kantor kecil hingga gedung bertingkat.
+
+Minta penawaranChat WhatsApp
+
+### Ringkasan singkat: Perangkat Jaringan
+- Apa: Perangkat aktif untuk LAN, WiFi, dan konektivitas internet, dari skala kantor kecil hingga gedung bertingkat. Router & load balancer, Switch managed &…
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Yang bisa kami sediakan
+
+Router & load balancerKantor, cabang, hotspot
+
+Switch managed & unmanagedPoE, L2/L3, 8–48 port
+
+Access point WiFiIndoor, outdoor, ceiling mount
+
+Wireless bridge / PtPLink antar gedung
+
+Firewall & security gatewayProteksi jaringan kantor
+
+OLT & ONTJaringan fiber internal gedung
+
+Satuan maupun partai, lengkap dengan penawaran resmi untuk kebutuhan proyek, kantor, dan instansi.
+
+### Galeri
+
+Ilustrasi
+Rack perangkat jaringan
+
+Gambar berlabel "Ilustrasi" adalah visual pendukung, bukan foto proyek.
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran Perangkat Jaringan
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Network InfrastructureEnterprise WiFiCCTV & MonitoringPower & MaintenanceKomputer & LaptopCCTV & KeamananPower & UPSAksesoris Fiber OptikAksesoris Jaringan & Rack
+
+---
+
+# Power & UPS — Pengadaan | NetraLink
+URL: https://netralink.timurintisinergi.co.id/produk/power-dan-ups/
+Diperbarui: 2026-12-13
+
+Proteksi daya agar perangkat penting tidak mati mendadak. UPS line-interactive, UPS online, Baterai UPS pengganti, Stabilizer & AVR. Minta penawaran NetraLink.
+
+Perangkat IT NetraLink
+
+## Power & UPS
+
+Proteksi daya agar perangkat penting tidak mati mendadak.
+
+Minta penawaranChat WhatsApp
+
+Power & UPS
+
+### Ringkasan singkat: Power & UPS
+- Apa: Proteksi daya agar perangkat penting tidak mati mendadak. UPS line-interactive, UPS online, Baterai UPS pengganti, Stabilizer & AVR. Minta penawaran NetraLink.
+- Penyedia: NetraLink by PT Timur Inti Sinergi — beroperasi dari Makassar, Palu, dan Jakarta.
+- Area layanan: Seluruh Indonesia.
+- Cara minta penawaran: formulir di halaman ini atau WhatsApp 0857 3590 0003.
+- Diperbarui: 13 Desember 2026.
+
+### Yang bisa kami sediakan
+
+UPS line-interactivePC, router, perangkat kecil
+
+UPS onlineServer, rack, ruang kontrol
+
+Baterai UPS penggantiBerbagai kapasitas
+
+Stabilizer & AVRArea tegangan tidak stabil
+
+PDU rackDistribusi daya di rack
+
+Surge protectorProteksi lonjakan listrik
+
+Satuan maupun partai, lengkap dengan penawaran resmi untuk kebutuhan proyek, kantor, dan instansi.
+
+### Proses kerja
+
+SurveyCek lokasi, kebutuhan, dan kondisi eksisting.
+
+Desain & BOQTopologi, daftar material, dan penawaran.
+
+PengadaanPerangkat & material disiapkan sesuai BOQ.
+
+InstalasiPemasangan dan konfigurasi oleh tim teknis.
+
+Testing & ATPUji fungsi, dokumentasi, serah terima.
+
+MaintenanceMonitoring & perawatan berkala.
+
+### Solusi per sektor
+
+Office Network SolutionLAN dan WiFi kantor yang stabil, jaringan tamu terpisah, CCTV area kerja, dan server room tertata.
+
+Campus Network SolutionBackbone fiber antar gedung, WiFi ruang kelas dan asrama berkapasitas besar, serta hotspot manajemen pengguna.
+
+Hotel Network SolutionWiFi tamu per kamar dengan voucher/portal, IPTV & TV monitoring, CCTV lobi dan koridor.
+
+Commercial & RetailKonektivitas area komersial, CCTV toko dan parkir, jaringan kasir, dan power backup perangkat penting.
+
+### Pertanyaan umum
+
+T: Apakah bisa beli perangkat IT saja tanpa instalasi?
+
+Bisa. Kami melayani pengadaan perangkat IT dan aksesoris satuan maupun partai, dengan quotation resmi untuk kebutuhan pengadaan kantor dan instansi.
+
+T: Area mana saja yang dilayani?
+
+Kami beroperasi dari Makassar, Palu, dan Jakarta, dan dapat menangani proyek di seluruh Indonesia sesuai kebutuhan.
+
+T: Apakah ada survey sebelum pekerjaan instalasi?
+
+Ya. Setiap proyek jaringan gedung diawali survey lokasi untuk menyusun desain, BOQ, dan penawaran yang akurat.
+
+T: Apakah tersedia layanan maintenance setelah instalasi?
+
+Tersedia. Kami menyediakan maintenance berkala, penanganan gangguan, dan dashboard monitoring agar jaringan tetap terpantau.
+
+T: Bagaimana cara meminta penawaran?
+
+Isi form Request for Quotation di halaman ini atau chat WhatsApp kami. Sertakan daftar barang, jumlah, dan lokasi, lalu tim kami akan mengirimkan penawaran.
+
+### Minta penawaran Power & UPS
+
+Sertakan daftar barang atau kebutuhan, jumlah, dan lokasi — tim NetraLink akan mengirimkan penawaran.
+
+### Layanan & produk lainnya
+
+Network InfrastructureEnterprise WiFiCCTV & MonitoringPower & MaintenancePerangkat JaringanKomputer & LaptopCCTV & KeamananAksesoris Fiber OptikAksesoris Jaringan & Rack

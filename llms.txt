@@ -33,3 +33,6 @@ Beroperasi dari Makassar, Palu, dan Jakarta; menangani proyek di seluruh Indones
 - [Power & UPS](https://netralink.timurintisinergi.co.id/produk/power-dan-ups/): Proteksi daya agar perangkat penting tidak mati mendadak.
 - [Aksesoris Fiber Optik](https://netralink.timurintisinergi.co.id/produk/aksesoris-fiber-optik/): Material pasif fiber untuk backbone gedung, antar lantai, hingga ke perangkat aktif.
 - [Aksesoris Jaringan & Rack](https://netralink.timurintisinergi.co.id/produk/aksesoris-jaringan-dan-rack/): Material copper, rack, dan manajemen kabel untuk instalasi yang rapi dan mudah dirawat.
+
+## Teks lengkap
+- https://netralink.timurintisinergi.co.id/llms-full.txt — isi semua halaman produk/layanan dalam teks biasa.
